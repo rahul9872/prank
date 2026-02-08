@@ -1,0 +1,78 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #ff5fa2, #ff9ad5);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    overflow: hidden;
+}
+
+.container {
+    background: rgba(255, 255, 255, 0.15);
+    padding: 35px;
+    border-radius: 22px;
+    max-width: 420px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+    z-index: 2;
+}
+
+h1 {
+    font-size: 2.2em;
+    margin-bottom: 15px;
+}
+
+p {
+    font-size: 1.15em;
+    margin-bottom: 25px;
+}
+
+button {
+    padding: 12px 28px;
+    font-size: 1.1em;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    margin: 10px;
+    transition: transform 0.2s;
+}
+
+button:hover {
+    transform: scale(1.08);
+}
+
+#yes {
+    background: #00e676;
+    color: black;
+}
+
+#no {
+    background: #ff5252;
+    color: white;
+    position: absolute;
+}
+
+.hidden {
+    display: none;
+}
+
+/* FLOATING HEARTS */
+.hearts::before {
+    content: "💖 💗 💓 💕 💞 💘";
+    position: fixed;
+    top: -10%;
+    left: 0;
+    right: 0;
+    font-size: 28px;
+    text-align: center;
+    animation: hearts 10s linear infinite;
+    opacity: 0.8;
+}
+
+@keyframes hearts {
+    0% { transform: translateY(0); }
+    100% { transform: translateY(120vh); }
+}

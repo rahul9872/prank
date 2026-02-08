@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>For You ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Floating Hearts -->
+<div class="hearts"></div>
+
+<!-- STEP 1 -->
+<div class="container" id="step1">
+    <h1>Hey ❤️</h1>
+    <p>I have something very special to tell you…</p>
+    <button onclick="nextStep()">Continue</button>
+</div>
+
+<!-- STEP 2 -->
+<div class="container hidden" id="step2">
+    <h1>💍</h1>
+    <p>
+        You make my ordinary days feel special.<br>
+        From lots of talks to endless laughs<br>
+        you’ve become the most important person in my life.<br>
+        And there’s something I’ve wanted to ask you…
+        <br><br>
+        Will you be mine forever?
+    </p>
+    <button id="yes" onclick="fakeYes()">YES 😍</button>
+    <button id="no" onmouseover="moveNo()">NO 😢</button>
+</div>
+
+<!-- FAKE YES -->
+<div class="container hidden" id="fakeYes">
+    <h1>💍 SHE SAID YES 💍</h1>
+    <p>
+        This is the happiest moment of my life 😭❤️  
+        I can’t believe this is real…
+    </p>
+</div>
+
+<!-- PRANK REVEAL -->
+<div class="container hidden" id="step3">
+    <h1>😂 CHAL NIKAL</h1>
+    <p>
+        Relax 😌 it’s just a prank!<br><br>
+        But honestly… you mean a lot to me 💖  
+        <br>Best friend forever 🫂
+    </p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
